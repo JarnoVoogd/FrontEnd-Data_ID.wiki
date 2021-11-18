@@ -4,7 +4,7 @@
 
 ### Week 1
 
-[Dag 1](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-1--%7C-25-Oktober)
+[Dag 1](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-1-%7C-8-November)
 
 [Dag 2](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-2-%7C-26-Oktober)
 
