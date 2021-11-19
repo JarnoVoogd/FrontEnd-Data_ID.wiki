@@ -8,7 +8,7 @@
 
 [Dag 2](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-2-%7C-9-November)
 
-[Dag 3](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-3-%7C-10-November)
+[Dag 3](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-4-%7C-11-November)
 
 [Dag 4](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-4-%7C-28-Oktober)
 
