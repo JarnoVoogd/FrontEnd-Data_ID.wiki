@@ -1,10 +1,11 @@
-Vandaag heb ik gewerkt aan mijn Wiki voor Functional Programming. Deze had ik niet af bij de oplevering en dit moet ik dus nog afmaken, het afmaken van de wiki zal nog minimaal een dag duren denk ik. 
+Vandaag ben ik begonnen met het uitproberen van d3, ik ben begonnen met spelen met de code in de codepens. Deze codepens waren als voorbeelden gegeven. Ook heb ik op MDN en andere bronnen gelezen over SVG en hoe ermee gewerkt kan worden. Ik had altijd het idee dat SVG's puur in illustrator gemaakt moesten worden. 
 
 ## Recap
 
 ### Wat heb ik gedaan?
-- Ik heb gewerkt aan de Wiki van het vorige vak, Functional Programming.
+- Ik ben begonnen met experimenteren met D3.
+- Ik heb onderzoek gedaan naar SVG
 
 ### Planning voor morgen
-- Als dat nodig is werken aan de wiki van Functional Programming
-- Beginnen met experimenteren met D3
+- Verder met D3 uitproberen
+
