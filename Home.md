@@ -15,7 +15,7 @@ De wiki is opgedeeld in de volgende onderdelen:
 
 [Dag 3](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-3-%7C-10-November)
 
-[Dag 4](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-4-%7C-28-Oktober)
+[Dag 4](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-4-%7C-11-November)
 
 [Dag 5](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-5-%7C-29-Oktober)
 
