@@ -16,7 +16,7 @@
 
 ### Week 2
 
-[Dag 6](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-6-%7C-1-November)
+[Dag 6](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-6-%7C-15-November)
 
 [Dag 7]()
 
