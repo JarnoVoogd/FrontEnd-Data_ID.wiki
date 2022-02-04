@@ -1,68 +1,66 @@
-Vandaag was een hele productieve dag, ik heb mijn barchart na veel moeite werkend gekregen. 
+Vandaag heb ik gewerkt aan de filters voor mijn barchart. Dit bleek moeilijker dan gedacht. 
 ```
-const margin = { top: 40, bottom: 10, left: 120, right: 20 };
-const width = 800 - margin.left - margin.right;
-const height = 600 - margin.top - margin.bottom;
+d3.select("#filter-allColors").on("change", function () {
+  const filtered_data = barChartData.filter(
+    d =>
+      d.color === "blue" ||
+      d.color === "yellow" ||
+      d.color === "red" ||
+      d.color === "brown" ||
+      d.color === "blue-gray" ||
+      d.color === "black" ||
+      d.color === "orange" ||
+      d.color === "hazel" ||
+      d.color === "pink" ||
+      d.color === "silver" ||
+      d.color === "red-blue" ||
+      d.color === "gold" ||
+      d.color === "green-yellow" ||
+      d.color === "white"
+  );
 
-const svg = d3
-  .select("body")
-  .append("svg")
-  .attr("width", width + margin.left + margin.right)
-  .attr("height", height + margin.top + margin.bottom);
+  update(filtered_data); // Update the chart with the filtered data
+});
 
-const g = svg
-  .append("g")
-  .attr("transform", `translate(${margin.left},${margin.top})`);
+d3.select("#filter-humanColors").on("change", function () {
+  const filtered_data = barChartData.filter(
+    d =>
+      d.color === "blue" ||
+      d.color === "brown" ||
+      d.color === "hazel" ||
+      d.color === "blue-gray"
+  );
 
-const xscale = d3.scaleLinear().range([0, width]);
-const yscale = d3.scaleBand().rangeRound([0, height]).paddingInner(0.1);
+  update(filtered_data); // Update the chart with the filtered data
+});
 
-const xaxis = d3.axisTop().scale(xscale);
-const g_xaxis = g.append("g").attr("class", "x axis");
-const yaxis = d3.axisLeft().scale(yscale);
-const g_yaxis = g.append("g").attr("class", "y axis");
+d3.select("#filter-extraterrestrialColors").on("change", function () {
+  const filtered_data = barChartData.filter(
+    d =>
+      d.color === "yellow" ||
+      d.color === "red" ||
+      d.color === "black" ||
+      d.color === "orange" ||
+      d.color === "pink" ||
+      d.color === "silver" ||
+      d.color === "gold" ||
+      d.color === "green-yellow" ||
+      d.color === "white"
+  );
 
-function update(new_data) {
-  // Update the scales with the API data
-  xscale.domain([0, d3.max(new_data, d => d.amount)]);
-  yscale.domain(new_data.map(d => d.color));
-  // Render the axis
-  g_xaxis.transition().call(xaxis);
-  g_yaxis.transition().call(yaxis);
-
-
-  const rect = g
-    .selectAll("rect")
-    .data(new_data, d => d.color)
-    .join(
-      // ENTER
-      // new elements
-      enter => {
-        const rect_enter = enter.append("rect").attr("x", 0);
-        rect_enter.append("title");
-        return rect_enter;
-      },
-      update => update,
-      exit => exit.remove()
-    );
-
-  rect
-    .transition()
-    .attr("height", yscale.bandwidth())
-    .attr("width", d => xscale(d.amount))
-    .attr("y", d => yscale(d.color))
-    .attr("class", "glow");
-
-  rect.select("title").text(d => d.amount);
-}
+  update(filtered_data); // Update the chart with the filtered data
+});
 ```
-Dit is de code die ik heb gebruikt om de barchart te tekenen. Ik liep constant tegen problemen aan maar dat bleek te liggen aan een klein foutje in mijn code. Daan Zwarthoed en Stein Bergervoet merkten dit richting het einde van de dag op, dit was een grote opluchting aangezien ik dacht dat ik opnieuw moest beginnen. Ik heb nog geen styling toegevoegd aan de pagina, dat wil ik morgen of overmorgen doen. De volgende stap is om werkende filters te maken zodat mijn barchart responsive is.
+Dit is de code die ik heb gebruikt om de filters te maken. Dit zijn de oogkleurfilters, deze werken in principe naar behoren. Ik kan nu dus filteren op alle oogkleuren, menselijke oogkleuren en extraterrestriele oogkleuren. De volgende stap was om een slider toe te voegen waarmee ik op aantal kon filteren, dit lukte me niet. Suwi zei dat hij me kon helpen maar ik moest ivm werk naar huis. Morgen is Suwi ook aanwezig en dan zal hij mij hiermee helpen.
+
+Thuis heb ik na werk de styling van mijn pagina in orde gemaakt. Ik heb online een gigantische lap css gevonden die een bewegende sterrenhemel creëert. [hier is de link](https://codepen.io/saransh/pen/LYGbwj).  
 
 ## Recap
 
 ### Wat heb ik gedaan?
-- Ik heb mijn visualisatie gebouwd.
+- Ik heb drie van de vier filters gebouwd
+- Ik heb de styling van mijn pagina in orde gemaakt
 
 ### Planning voor morgen
-- Filters toevoegen aan mijn barchart
+- Een "aantal" filter bouwen
 
