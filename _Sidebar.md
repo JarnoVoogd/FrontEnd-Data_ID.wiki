@@ -22,7 +22,7 @@
 
 [Dag 8](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-8-%7C-17-November)
  
-[Dag 9]()
+[Dag 9](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-9-%7C-18-November)
 
 [Dag 10]()
 
