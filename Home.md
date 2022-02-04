@@ -23,7 +23,7 @@ De wiki is opgedeeld in de volgende onderdelen:
 
 [Dag 6](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-6-%7C-15-November)
 
-[Dag 7]()
+[Dag 7](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki/Dag-7-%7C-13-November)
 
 [Dag 8]()
  
