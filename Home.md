@@ -5,6 +5,8 @@ De wiki is opgedeeld in de volgende onderdelen:
 
 ## [🏠 Home ](https://github.com/JarnoVoogd/FrontEnd-Data_ID/wiki)
 
+Project Tech is opgebouwd uit 3 vakken; Project Tech, Back End en Front End. In het eerste deel van Project Tech zal ik bij de verschillende vakken apart werken aan onderdelen van mijn 'feature'. Vanaf week 5 zullen de drie vakken samengevoegd worden en moet ik mijn feature samenstellen.
+
 ## [📅 Logboek ]()
 
 ### Week 1
